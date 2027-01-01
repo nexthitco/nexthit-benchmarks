@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use NextHit benchmarks or data studies, please cite them."
+title: "NextHit Open Benchmarks and Citation Registry"
+type: dataset
+authors:
+  - name: NextHit
+    website: "https://nexthit.co"
+url: "https://nexthit.co"
+repository-code: "https://github.com/nexthitco/nexthit-benchmarks"
+license: CC-BY-4.0
+date-released: 2026-12-27
+keywords:
+  - music industry
+  - benchmarks
+  - music distribution
+  - AI music
+references:
+  - type: report
+    title: "The 45-second TikTok trap: why 89% of default official clips miss the viral hook"
+    authors:
+      - name: NextHit
+    date-released: 2026-12-10
+    url: "https://nexthit.co/blog/45-second-tiktok-trap/"
+  - type: report
+    title: "The Loudest-Part Lie: Why 59.3% of Viral TikTok Hooks Start Quiet and Peak Late"
+    authors:
+      - name: NextHit
+    date-released: 2026-12-29
+    url: "https://nexthit.co/blog/the-loudest-part-lie-tiktok-hooks-2026/"
+  - type: database
+    title: "AI vs. Hybrid vs. Human Music Release Index (Edition 2026-12)"
+    authors:
+      - name: NextHit
+    date-released: 2026-12-21
+    url: "https://nexthit.co/ai-release-index/"
+  - type: database
+    title: "Distributor AI and Bot-Fraud Policy Index (Edition 2026-q4-v1)"
+    authors:
+      - name: NextHit
+    date-released: 2026-12-21
+    url: "https://nexthit.co/music-distributors/ai-fraud-policy/"
